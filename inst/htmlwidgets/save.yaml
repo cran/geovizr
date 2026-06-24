@@ -1,0 +1,10 @@
+dependencies:
+ - name: utils
+   version: 1.0.0
+   src: htmlwidgets/helpers
+   script: utils.js
+ - name: save
+   version: 1.0.0
+   src: htmlwidgets/geoviz
+   script: index.min.js
+
